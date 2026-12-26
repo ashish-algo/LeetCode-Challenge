@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/0238-product-of-array-except-self) |
 | [0704-binary-search](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0875-koko-eating-bananas](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 ## Prefix Sum
 |  |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/0033-search-in-rotated-sorted-array) |
 | [0704-binary-search](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0875-koko-eating-bananas](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 ## Ternary Search
 |  |
