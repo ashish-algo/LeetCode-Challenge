@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/0242-valid-anagram) |
+| [2517-maximum-tastiness-of-candy-basket](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2517-maximum-tastiness-of-candy-basket) |
 ## Array
 |  |
 | ------- |
@@ -26,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/1870-minimum-speed-to-arrive-on-time) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2226-maximum-candies-allocated-to-k-children) |
+| [2517-maximum-tastiness-of-candy-basket](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2517-maximum-tastiness-of-candy-basket) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -42,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/1870-minimum-speed-to-arrive-on-time) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2226-maximum-candies-allocated-to-k-children) |
+| [2517-maximum-tastiness-of-candy-basket](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2517-maximum-tastiness-of-candy-basket) |
 ## Ternary Search
 |  |
 | ------- |
@@ -50,4 +53,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
+| [2517-maximum-tastiness-of-candy-basket](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2517-maximum-tastiness-of-candy-basket) |
 <!---LeetCode Topics End-->
