@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2517-maximum-tastiness-of-candy-basket) |
+| [2560-house-robber-iv](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2560-house-robber-iv) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2517-maximum-tastiness-of-candy-basket) |
+| [2560-house-robber-iv](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2560-house-robber-iv) |
 ## Ternary Search
 |  |
 | ------- |
@@ -54,4 +56,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2517-maximum-tastiness-of-candy-basket) |
+| [2560-house-robber-iv](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2560-house-robber-iv) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2560-house-robber-iv](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2560-house-robber-iv) |
 <!---LeetCode Topics End-->
