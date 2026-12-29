@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0242-valid-anagram](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/0242-valid-anagram) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2517-maximum-tastiness-of-candy-basket) |
+| [2616-minimize-the-maximum-difference-of-pairs](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2616-minimize-the-maximum-difference-of-pairs) |
 ## Array
 |  |
 | ------- |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2517-maximum-tastiness-of-candy-basket) |
 | [2560-house-robber-iv](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2560-house-robber-iv) |
+| [2616-minimize-the-maximum-difference-of-pairs](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2616-minimize-the-maximum-difference-of-pairs) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -47,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2517-maximum-tastiness-of-candy-basket) |
 | [2560-house-robber-iv](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2560-house-robber-iv) |
+| [2616-minimize-the-maximum-difference-of-pairs](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2616-minimize-the-maximum-difference-of-pairs) |
 ## Ternary Search
 |  |
 | ------- |
@@ -57,8 +60,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2517-maximum-tastiness-of-candy-basket) |
 | [2560-house-robber-iv](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2560-house-robber-iv) |
+| [2616-minimize-the-maximum-difference-of-pairs](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2616-minimize-the-maximum-difference-of-pairs) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [2560-house-robber-iv](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2560-house-robber-iv) |
+| [2616-minimize-the-maximum-difference-of-pairs](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2616-minimize-the-maximum-difference-of-pairs) |
 <!---LeetCode Topics End-->
