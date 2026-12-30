@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/0242-valid-anagram) |
+| [1898-maximum-number-of-removable-characters](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/1898-maximum-number-of-removable-characters) |
 ## Sorting
 |  |
 | ------- |
@@ -26,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1760-minimum-limit-of-balls-in-a-bag](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/1760-minimum-limit-of-balls-in-a-bag) |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/1870-minimum-speed-to-arrive-on-time) |
+| [1898-maximum-number-of-removable-characters](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/1898-maximum-number-of-removable-characters) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2517-maximum-tastiness-of-candy-basket) |
@@ -45,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1760-minimum-limit-of-balls-in-a-bag](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/1760-minimum-limit-of-balls-in-a-bag) |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/1870-minimum-speed-to-arrive-on-time) |
+| [1898-maximum-number-of-removable-characters](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/1898-maximum-number-of-removable-characters) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2517-maximum-tastiness-of-candy-basket) |
@@ -66,4 +69,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2560-house-robber-iv](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2560-house-robber-iv) |
 | [2616-minimize-the-maximum-difference-of-pairs](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2616-minimize-the-maximum-difference-of-pairs) |
+## Two Pointers
+|  |
+| ------- |
+| [1898-maximum-number-of-removable-characters](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/1898-maximum-number-of-removable-characters) |
 <!---LeetCode Topics End-->
