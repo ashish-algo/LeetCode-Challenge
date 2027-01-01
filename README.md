@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/0033-search-in-rotated-sorted-array) |
+| [0278-first-bad-version](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/0278-first-bad-version) |
 | [0704-binary-search](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/0875-koko-eating-bananas) |
@@ -73,4 +74,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1898-maximum-number-of-removable-characters](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/1898-maximum-number-of-removable-characters) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
