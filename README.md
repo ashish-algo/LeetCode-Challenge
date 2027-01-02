@@ -5,10 +5,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/0242-valid-anagram) |
+| [1796-second-largest-digit-in-a-string](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/1796-second-largest-digit-in-a-string) |
 ## String
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/0242-valid-anagram) |
+| [1796-second-largest-digit-in-a-string](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/1796-second-largest-digit-in-a-string) |
 | [1898-maximum-number-of-removable-characters](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/1898-maximum-number-of-removable-characters) |
 ## Sorting
 |  |
