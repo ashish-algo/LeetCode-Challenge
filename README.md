@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2517-maximum-tastiness-of-candy-basket) |
 | [2560-house-robber-iv](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2560-house-robber-iv) |
+| [2594-minimum-time-to-repair-cars](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2594-minimum-time-to-repair-cars) |
 | [2616-minimize-the-maximum-difference-of-pairs](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2616-minimize-the-maximum-difference-of-pairs) |
 ## Prefix Sum
 |  |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2517-maximum-tastiness-of-candy-basket) |
 | [2560-house-robber-iv](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2560-house-robber-iv) |
+| [2594-minimum-time-to-repair-cars](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2594-minimum-time-to-repair-cars) |
 | [2616-minimize-the-maximum-difference-of-pairs](https://github.com/ashish-algo/LeetCode-Challenge/tree/master/2616-minimize-the-maximum-difference-of-pairs) |
 ## Ternary Search
 |  |
