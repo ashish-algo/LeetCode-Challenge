@@ -13,7 +13,7 @@ public:
         for(int i = 0; i < s.length(); i++) {
 
             if(!removed[i]) {
-                if(j < p.length() && s[i] == p[j]) {
+                if(s[i] == p[j]) {
                     j++;
                 }
 
